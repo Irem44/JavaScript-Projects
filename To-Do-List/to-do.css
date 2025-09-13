@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+.flex_row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.flex_column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.flex_between {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container {
+  width: 500px;
+  height: 600px;
+  border: 2px solid rgb(4, 4, 108);
+  border-radius: 10px;
+}
+.input_container {
+  width: 400px;
+  height: 60px;
+  padding: 10px;
+}
+.list_container {
+  width: 400px;
+  height: 350px;
+  margin-top: 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 5px;
+}
+.input {
+  width: 320px;
+  height: 30px;
+  border: none;
+  border-bottom: 2px solid rgb(2, 2, 82);
+
+  margin-right: 10px;
+  font-size: 15px;
+}
+.input:focus {
+  outline: none;
+}
+
+.button {
+  width: 60px;
+  height: 35px;
+  background-color: rgb(3, 3, 98);
+  color: white;
+  padding: 5px;
+  border: 1px solid rgb(3, 3, 98);
+  border-radius: 10px;
+
+  font-size: 15px;
+}
+.list-element {
+  width: 380px;
+  height: 35px;
+  padding: 20px;
+  border: 2px solid rgb(3, 3, 98);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+}

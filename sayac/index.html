@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./sayac.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="flex_column">
+    <h1 style="color: rgb(216, 73, 21); font-size: 35px">Sayaç</h1>
+    <div class="container flex_row">
+      <div class="number flex_column" id="contant">0</div>
+      <button type="button" onclick="arttir()" class="buttons">Arttır</button>
+      <button type="button" onclick="azalt()" class="buttons">Azalt</button>
+      <button type="button" onclick="reset()" class="buttons">Sıfırla</button>
+      <button type="button" class="buttons" id="theme">
+        <i class="fa-solid fa-sun" id="theme-icon"></i>
+      </button>
+    </div>
+
+    <script src="./sayac.js"></script>
+  </body>
+</html>
